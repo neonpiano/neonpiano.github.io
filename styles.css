@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', monospace;
+    background: #000;
+    color: #00ff00;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    text-align: center;
+    max-width: 600px;
+    padding: 40px 20px;
+}
+
+.hero {
+    margin-bottom: 60px;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #00ff00;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 1.2rem;
+    color: #00ff00;
+    margin-bottom: 40px;
+}
+
+.download {
+    margin-bottom: 80px;
+}
+
+.download-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: transparent;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    min-width: 120px;
+}
+
+.download-btn:hover {
+    background: #00ff00;
+    color: #000;
+}
+
+.footer {
+    border-top: 1px solid #00ff00;
+    padding-top: 30px;
+}
+
+.footer a {
+    color: #00ff00;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.privacy-link {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.privacy-link:hover {
+    opacity: 1;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2.5rem;
+    }
+    
+    .description {
+        font-size: 1rem;
+    }
+    
+    .download-btn {
+        min-width: 200px;
+        font-size: 1rem;
+    }
+}
