@@ -4,15 +4,11 @@ document.addEventListener('DOMContentLoaded', function() {
     
     iosBtn.addEventListener('click', function(e) {
         e.preventDefault();
-        // Replace with your iOS App Store link
-        // window.open('https://apps.apple.com/app/your-app-id', '_blank');
-        alert('Please set your iOS App Store link');
+        window.open('https://apps.apple.com/us/app/neon-piano-8-bit-sound/id6748142534', '_blank');
     });
     
     androidBtn.addEventListener('click', function(e) {
         e.preventDefault();
-        // Replace with your Google Play Store link
-        // window.open('https://play.google.com/store/apps/details?id=your.package.name', '_blank');
-        alert('Please set your Google Play Store link');
+        window.open('https://play.google.com/store/apps/details?id=com.vuniverse.neonpiano', '_blank');
     });
 });
